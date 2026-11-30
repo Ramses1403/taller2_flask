@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilos del Menú Principal */
+.menu-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-menu {
+    width: 160px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-menu:hover {
+    transform: scale(1.03);
+    opacity: 0.92;
+}
+
+.btn-morado {
+    background-color: #b112a4;
+}
+
+.btn-verde {
+    background-color: #8cc61f;
+}
+
+/* Estilos de las Tarjetas y Formularios */
+.card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 30px 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #222;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.form-group label {
+    display: block;
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.btn-submit-container {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-azul {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-azul:hover {
+    background-color: #0069d9;
+}
+
+.resultados {
+    margin-top: 15px;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.volver {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.volver:hover {
+    text-decoration: underline;
+}
